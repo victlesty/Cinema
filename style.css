@@ -1,0 +1,55 @@
+body {
+    background-color: #000000;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+}
+header {
+    background: black;
+    padding: 20px;
+}
+header h1 {
+    color: red;
+    margin-left:20px;
+}
+.banner {
+    background: url("banner/captain.jpg");
+    background-size: center;
+    background-position: no-repeat;
+    background-size: cover;
+    padding: 100px 40px;
+}
+.banner h2 {
+    font-size: 40px;
+}
+.banner button {
+    padding: 10px 20px;
+    border: none;
+    background: red;
+    color: white;
+    cursor: pointer;
+    margin-top: 8px;
+}
+.titulo {
+    margin-left: 20px;
+}
+.content {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+.filme {
+    text-align: center;
+    cursor: pointer;
+}
+.filme img {
+    width: 180px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.filme img:hover {
+    transform: scale(0.9);
+}
+.filme p {
+    margin-top: 5px
+}
